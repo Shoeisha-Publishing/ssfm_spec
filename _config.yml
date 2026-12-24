@@ -1,0 +1,12 @@
+title: SAT-System flavored Markdown 仕様
+description: SAT Systemで組版する原稿の記法（SSfM）の仕様
+lang: ja
+theme: minima
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+header_pages:
+  - index.md
+  - en/index.md
