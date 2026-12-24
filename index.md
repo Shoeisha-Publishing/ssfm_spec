@@ -6,7 +6,7 @@ title: 概要
 
 # SAT-System flavored Markdown（SSfM）仕様
 
-版：0.1（草案）／最終更新：2026-12-24
+版：0.2（草案）／最終更新：2026-12-24
 
 SAT-System flavored Markdown（以下 **SSfM**）は、自動組版エンジン **SAT System** で書籍・記事を組版するための原稿記法です。Pandoc Markdown を基盤とし、日本語組版や電子書籍制作に必要な独自記法を加えています。
 
@@ -37,6 +37,7 @@ SAT-System flavored Markdown（以下 **SSfM**）は、自動組版エンジン 
 | [10. 相互参照](10-cross-references.html) | ID の付け方と参照の書き方 |
 | [11. IFディレクティブとマクロ](11-directives-macros.html) | 出力別の書き分け、柱・改ページのマクロ |
 | [12. リファレンス](12-reference.html) | 記法一覧、エラー一覧、使用できない文字、用語集 |
+| [13. GFM・VFMとの差分](13-comparison.html) | GitHub Flavored Markdown、Vivliostyle Flavored Markdown との違い |
 
 ## 表記上の約束
 

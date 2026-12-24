@@ -7,7 +7,7 @@ lang: en
 
 # SAT-System flavored Markdown (SSfM) Specification
 
-Version 0.1 (draft) / Last updated: 2026-12-24
+Version 0.2 (draft) / Last updated: 2026-12-24
 
 SAT-System flavored Markdown (**SSfM**) is the manuscript notation used to typeset books and articles with **SAT System**, an automatic typesetting engine. It is based on Pandoc Markdown and adds notations needed for Japanese typesetting and e-book production.
 
@@ -40,6 +40,7 @@ Note that the notation is designed for Japanese typesetting. Many examples in th
 | [10. Cross-References](10-cross-references.html) | Assigning IDs and writing references |
 | [11. IF Directives and Macros](11-directives-macros.html) | Output-specific content, running-head and page-break macros |
 | [12. Reference](12-reference.html) | Notation list, errors, unusable characters, glossary |
+| [13. Differences from GFM and VFM](13-comparison.html) | How SSfM differs from GitHub Flavored Markdown and Vivliostyle Flavored Markdown |
 
 ## Conventions
 

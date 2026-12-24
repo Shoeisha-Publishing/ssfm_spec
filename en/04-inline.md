@@ -87,6 +87,7 @@ Write `{base text|ruby}`. The base text and the ruby are separated by a half-wid
 {闇の翼|ダークウィング}
 ```
 
+- Write only one vertical bar (mono ruby and escaping with `\|` cannot be used; they cause a build error in PDF). A base text containing a space does not become ruby.
 - A string is recognized as ruby when a vertical bar appears inside braces. Do not write this form for any other purpose.
 - Inside a table cell, the vertical bar conflicts with the cell separator. Be careful when using ruby in tables.
 

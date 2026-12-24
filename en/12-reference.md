@@ -83,6 +83,7 @@ Fixed-layout EPUB is generated from the e-book PDF, so it follows the PDF notati
 | An HTML tag, a disallowed attribute, a link with a disallowed URL, or an image path outside the manuscript folder, in a build without a publication yml | 2.6 |
 | The first item in a `.fig-top` fence is neither a figure nor a table | PDF |
 | A `pagemode` `name` with characters other than alphanumerics and hyphens | PDF (EPUB: in builds without a publication yml) |
+| `~~strikethrough~~`, or ruby with two or more vertical bars | PDF |
 | `"` or `\` inside the parentheses of `@@@BEGIN_AUTHOR` or `@@@AUTHOR_NAME` | |
 
 ### Notation output as literal text
@@ -166,4 +167,5 @@ After typesetting, also check the following.
 | Version | Date | Content |
 |---|---|---|
 | 0.1 (draft) | 2026-12-24 | Published |
+| 0.2 (draft) | 2026-12-24 | Added Chapter 13 "Differences from GFM and VFM", the author introduction macros, and the limitations on ruby and strikethrough |
 {% endraw %}
